@@ -1,0 +1,50 @@
+id,titre,lieu,ville,date,categorie,jauge,public,prix_billet
+1,Machines à rêver,Théâtre de Saint-Denis,Saint-Denis,2027/02/01,CONCERT,200,96,15
+2,Nuit des musées numérique,Maison de la Danse ,Lyon,2027-07-02,Concert,80,37,gratuit
+3,Exposition systèmes vivants,Le Sucre,Lyon,2027/04/23,theatre,800,566,15
+4,Atelier p5.js débutants,Le Trianon,Paris,23/03/2027,Musique,,101,15
+5,Corps vibrants,La Gaîté Lyrique,Paris,04/07/2027,danse,200,150,
+6,Nuit des musées numérique,Le Sucre,Lyon,2027-02-13,Conférence,500,259,"25,50"
+7,Théâtre des algorithmes,Maison de la Danse ,Lyon,2027-04-23,CONCERT,80,63,
+8,Le pli du son,Le CENTQUATRE,Paris,13/02/2027,Conférence,350,950,"20,00"
+9,Cartographies sensibles,Stereolux,Nantes,22/04/2027,exposition,800,801,"25,50"
+10,Poésie augmentée,Le Sucre,Lyon,2027-12-08,Théâtre,350,204,"25,50"
+11,Atelier p5.js débutants,Théâtre de Saint-Denis,Saint-Denis,2027-06-27,conference,120,109,
+12,Concert génératif,Cité des Sciences,Paris,2027/02/07,conference,800,428,-5
+13,Poésie augmentée,Théâtre de Saint-Denis,Saint-Denis,05/08/2027,theatre,120,58,gratuit
+14,Sculptures de lumière,Le Cube,Garges,2027/10/14,Projection,350,200,15
+15,Danse des capteurs,La Gaîté Lyrique,Paris,2027-01-28,CONCERT,120,92,
+16,Nuit des ondes,  Le Sucre ,Nantes,20/07/2027,Musique,500,244,gratuit
+17,Danse des capteurs,Théâtre de Saint-Denis,Saint-Denis,25/09/2027,exposition,800,444,"20,00"
+18,Le pli du son,Friche la Belle de Mai,Marseille,2027/01/24,projection cinéma,200,205,
+19,Conférence art et IA,La Gaîté Lyrique,Paris,2027/11/10,exposition,500,378,15
+20,Conférence art et IA,Le Sucre,Lyon,2027/09/01,Atelier,200,133,"12,50"
+21,Cartographies sensibles,Le CENTQUATRE,Paris,32/13/2027,Exposition,80,29,8
+22,Nuit des musées numérique,Palais de Tokyo,Paris,2027/11/16,Danse,120,59,
+23,Cinéma élargi,Le CENTQUATRE,Paris,2027/09/25,Conférence,800,360,"20,00"
+24,Nuit des ondes,Friche la Belle de Mai,Marseille,2027-09-15,Théâtre,120,56,"20,00"
+25,Cartographies sensibles,Maison de la Danse ,Lyon,2027-04-01,concert,800,618,15
+26,Poésie augmentée,Stereolux,Nantes,2027-02-17,Exposition,200,160,15
+27,Danse des capteurs,Le Cube,Garges,19/10/2027,EXPOSITION,120,106,
+28,Corps vibrants,La Gaîté Lyrique,Paris,22/02/2027,Musique,200,123,8
+29,Poésie augmentée,Le Trianon,Paris,24/07/2027,danse,80,38,15
+30,Exposition systèmes vivants,Palais de Tokyo,Paris,06/07/2027,Musique,350,170,"12,50"
+31,Résonances morphiques,Le Trianon,Paris,2027-11-18,exposition,80,79,
+32,Cinéma élargi,Le Lieu Unique,Nantes,2027-08-16,Concert,350,341,15
+33,Poésie augmentée,Le Lieu Unique,Nantes,26/05/2027,Projection,200,123,"25,50"
+34,Corps vibrants,Palais de Tokyo,Paris,2027-04-10,atelier pratique,80,58,gratuit
+35,Le pli du son,Le Trianon,Paris,19/01/2027,concert,500,494,gratuit
+36,Résonances morphiques,Le Sucre,Lyon,2027-02-28,conference,80,59,"25,50"
+37,Danse des capteurs,La Gaîté Lyrique,Paris,2027/10/08,projection cinéma,500,164,"12,50"
+38,Cinéma élargi,Stereolux,Nantes,2027/05/07,Exposition,800,428,"20,00"
+39,Nuit des ondes,Théâtre de Saint-Denis,Saint-Denis,10/11/2027,danse,200,199,"12,50"
+40,Écologies numériques,Maison de la Danse ,Lyon,2027-10-04,Conférence,500,229,"20,00"
+41,Théâtre des algorithmes,La Gaîté Lyrique,Paris,12/04/2027,projection cinéma,120,75,gratuit
+42,Écologies numériques,Le Trianon,Paris,2027/11/27,theatre,200,199,"12,50"
+43,Futurs perdus,La Gaîté Lyrique,Paris,2027/02/24,atelier pratique,120,60,gratuit
+44,Corps vibrants,Le CENTQUATRE,Paris,21/11/2027,CONCERT,500,333,
+45,Écologies numériques,Théâtre de Saint-Denis,Saint-Denis,27/07/2027,theatre,80,24,
+46,Machines à rêver,Palais de Tokyo,Paris,2027/12/15,CONCERT,800,496,"12,50"
+47,Danse des capteurs,Le Cube,Garges,2027-03-18,Exposition,200,147,15
+48,Machines à rêver,Le Trianon,Paris,2027-05-12,Conférence,200,91,15
+6,Nuit des musées numérique,Le Sucre,Lyon,2027-02-13,Conférence,500,259,"25,50"

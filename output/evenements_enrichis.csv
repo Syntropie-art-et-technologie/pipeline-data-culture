@@ -1,0 +1,49 @@
+id,titre,lieu,ville,date,categorie,jauge,public,prix_billet,anomalies,mois,saison,weekend,taux_remplissage,recette_estimee
+1,Machines à rêver,Théâtre de Saint-Denis,Saint-Denis,2027-02-01,Concert,200.0,96.0,15.0,,2.0,Hiver,False,0.48,1440.0
+2,Nuit des musées numérique,Maison de la Danse,Lyon,2027-07-02,Concert,80.0,37.0,0.0,,7.0,Été,False,0.462,0.0
+3,Exposition systèmes vivants,Le Sucre,Lyon,2027-04-23,Théâtre,800.0,566.0,15.0,,4.0,Printemps,False,0.708,8490.0
+4,Atelier p5.js débutants,Le Trianon,Paris,2027-03-23,Concert,,101.0,15.0,jauge_manquante,3.0,Printemps,False,,1515.0
+5,Corps vibrants,La Gaîté Lyrique,Paris,2027-07-04,Danse,200.0,150.0,,,7.0,Été,True,0.75,
+6,Nuit des musées numérique,Le Sucre,Lyon,2027-02-13,Conférence,500.0,259.0,25.5,,2.0,Hiver,True,0.518,6604.5
+7,Théâtre des algorithmes,Maison de la Danse,Lyon,2027-04-23,Concert,80.0,63.0,,,4.0,Printemps,False,0.788,
+8,Le pli du son,Le CENTQUATRE,Paris,2027-02-13,Conférence,350.0,950.0,20.0,public_superieur_jauge,2.0,Hiver,True,1.0,19000.0
+9,Cartographies sensibles,Stereolux,Nantes,2027-04-22,Exposition,800.0,801.0,25.5,public_superieur_jauge,4.0,Printemps,False,1.0,20425.5
+10,Poésie augmentée,Le Sucre,Lyon,2027-12-08,Théâtre,350.0,204.0,25.5,,12.0,Hiver,False,0.583,5202.0
+11,Atelier p5.js débutants,Théâtre de Saint-Denis,Saint-Denis,2027-06-27,Conférence,120.0,109.0,,,6.0,Été,True,0.908,
+12,Concert génératif,Cité des Sciences,Paris,2027-02-07,Conférence,800.0,428.0,-5.0,prix_negatif,2.0,Hiver,True,0.535,
+13,Poésie augmentée,Théâtre de Saint-Denis,Saint-Denis,2027-08-05,Théâtre,120.0,58.0,0.0,,8.0,Été,False,0.483,0.0
+14,Sculptures de lumière,Le Cube,Garges,2027-10-14,Projection,350.0,200.0,15.0,,10.0,Automne,False,0.571,3000.0
+15,Danse des capteurs,La Gaîté Lyrique,Paris,2027-01-28,Concert,120.0,92.0,,,1.0,Hiver,False,0.767,
+16,Nuit des ondes,Le Sucre,Nantes,2027-07-20,Concert,500.0,244.0,0.0,,7.0,Été,False,0.488,0.0
+17,Danse des capteurs,Théâtre de Saint-Denis,Saint-Denis,2027-09-25,Exposition,800.0,444.0,20.0,,9.0,Automne,True,0.555,8880.0
+18,Le pli du son,Friche la Belle de Mai,Marseille,2027-01-24,Projection,200.0,205.0,,public_superieur_jauge,1.0,Hiver,True,1.0,
+19,Conférence art et IA,La Gaîté Lyrique,Paris,2027-11-10,Exposition,500.0,378.0,15.0,,11.0,Automne,False,0.756,5670.0
+20,Conférence art et IA,Le Sucre,Lyon,2027-09-01,Atelier,200.0,133.0,12.5,,9.0,Automne,False,0.665,1662.5
+21,Cartographies sensibles,Le CENTQUATRE,Paris,,Exposition,80.0,29.0,8.0,date_invalide,,,False,0.362,232.0
+22,Nuit des musées numérique,Palais de Tokyo,Paris,2027-11-16,Danse,120.0,59.0,,,11.0,Automne,False,0.492,
+23,Cinéma élargi,Le CENTQUATRE,Paris,2027-09-25,Conférence,800.0,360.0,20.0,,9.0,Automne,True,0.45,7200.0
+24,Nuit des ondes,Friche la Belle de Mai,Marseille,2027-09-15,Théâtre,120.0,56.0,20.0,,9.0,Automne,False,0.467,1120.0
+25,Cartographies sensibles,Maison de la Danse,Lyon,2027-04-01,Concert,800.0,618.0,15.0,,4.0,Printemps,False,0.772,9270.0
+26,Poésie augmentée,Stereolux,Nantes,2027-02-17,Exposition,200.0,160.0,15.0,,2.0,Hiver,False,0.8,2400.0
+27,Danse des capteurs,Le Cube,Garges,2027-10-19,Exposition,120.0,106.0,,,10.0,Automne,False,0.883,
+28,Corps vibrants,La Gaîté Lyrique,Paris,2027-02-22,Concert,200.0,123.0,8.0,,2.0,Hiver,False,0.615,984.0
+29,Poésie augmentée,Le Trianon,Paris,2027-07-24,Danse,80.0,38.0,15.0,,7.0,Été,True,0.475,570.0
+30,Exposition systèmes vivants,Palais de Tokyo,Paris,2027-07-06,Concert,350.0,170.0,12.5,,7.0,Été,False,0.486,2125.0
+31,Résonances morphiques,Le Trianon,Paris,2027-11-18,Exposition,80.0,79.0,,,11.0,Automne,False,0.988,
+32,Cinéma élargi,Le Lieu Unique,Nantes,2027-08-16,Concert,350.0,341.0,15.0,,8.0,Été,False,0.974,5115.0
+33,Poésie augmentée,Le Lieu Unique,Nantes,2027-05-26,Projection,200.0,123.0,25.5,,5.0,Printemps,False,0.615,3136.5
+34,Corps vibrants,Palais de Tokyo,Paris,2027-04-10,Atelier,80.0,58.0,0.0,,4.0,Printemps,True,0.725,0.0
+35,Le pli du son,Le Trianon,Paris,2027-01-19,Concert,500.0,494.0,0.0,,1.0,Hiver,False,0.988,0.0
+36,Résonances morphiques,Le Sucre,Lyon,2027-02-28,Conférence,80.0,59.0,25.5,,2.0,Hiver,True,0.738,1504.5
+37,Danse des capteurs,La Gaîté Lyrique,Paris,2027-10-08,Projection,500.0,164.0,12.5,,10.0,Automne,False,0.328,2050.0
+38,Cinéma élargi,Stereolux,Nantes,2027-05-07,Exposition,800.0,428.0,20.0,,5.0,Printemps,False,0.535,8560.0
+39,Nuit des ondes,Théâtre de Saint-Denis,Saint-Denis,2027-11-10,Danse,200.0,199.0,12.5,,11.0,Automne,False,0.995,2487.5
+40,Écologies numériques,Maison de la Danse,Lyon,2027-10-04,Conférence,500.0,229.0,20.0,,10.0,Automne,False,0.458,4580.0
+41,Théâtre des algorithmes,La Gaîté Lyrique,Paris,2027-04-12,Projection,120.0,75.0,0.0,,4.0,Printemps,False,0.625,0.0
+42,Écologies numériques,Le Trianon,Paris,2027-11-27,Théâtre,200.0,199.0,12.5,,11.0,Automne,True,0.995,2487.5
+43,Futurs perdus,La Gaîté Lyrique,Paris,2027-02-24,Atelier,120.0,60.0,0.0,,2.0,Hiver,False,0.5,0.0
+44,Corps vibrants,Le CENTQUATRE,Paris,2027-11-21,Concert,500.0,333.0,,,11.0,Automne,True,0.666,
+45,Écologies numériques,Théâtre de Saint-Denis,Saint-Denis,2027-07-27,Théâtre,80.0,24.0,,,7.0,Été,False,0.3,
+46,Machines à rêver,Palais de Tokyo,Paris,2027-12-15,Concert,800.0,496.0,12.5,,12.0,Hiver,False,0.62,6200.0
+47,Danse des capteurs,Le Cube,Garges,2027-03-18,Exposition,200.0,147.0,15.0,,3.0,Printemps,False,0.735,2205.0
+48,Machines à rêver,Le Trianon,Paris,2027-05-12,Conférence,200.0,91.0,15.0,,5.0,Printemps,False,0.455,1365.0
