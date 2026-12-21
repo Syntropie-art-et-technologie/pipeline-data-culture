@@ -9,7 +9,7 @@
 
 ### Ce que démontre ce projet
 
-Le champ **Data Engineering** de la cartographie des compétences Syntropie, porté par le profil de Brendon Silva (data scientist senior : Python, PySpark, Databricks, Snowflake, FastAPI) : une chaîne de traitement complète, structurée comme un projet industriel, appliquée au cas que Syntropie connaît de l'intérieur — les données d'événements culturels.
+Le champ **Data Engineering** de la cartographie des compétences Syntropie, porté par le profil data engineering de Syntropie (Python, PySpark, Databricks, Snowflake, FastAPI) : une chaîne de traitement complète, structurée comme un projet industriel, appliquée au cas que Syntropie connaît de l'intérieur — les données d'événements culturels.
 
 Le fichier d'exemple est volontairement **sale**, comme le sont les exports réels de billetterie et de tableurs : trois formats de dates mélangés, catégories en sept graphies, prix en « 12,50 » et en « gratuit », une jauge manquante, un doublon, un public supérieur à la jauge, une date invalide. Le pipeline les absorbe tous, et **signale chaque anomalie au lieu de la corriger en silence**.
 
@@ -46,7 +46,7 @@ Ouvrez ensuite `output/rapport.html` : synthèse (événements, public, rempliss
 
 ### What this project demonstrates
 
-The **Data Engineering** field of Syntropie's skills map, carried by Brendon Silva's profile (senior data scientist: Python, PySpark, Databricks, Snowflake, FastAPI): a complete processing chain, structured like an industrial project, applied to cultural event data.
+The **Data Engineering** field of Syntropie's skills map, carried by Syntropie's data engineering profile (Python, PySpark, Databricks, Snowflake, FastAPI): a complete processing chain, structured like an industrial project, applied to cultural event data.
 
 The sample file is deliberately **dirty**, like real ticketing and spreadsheet exports: three mixed date formats, seven spellings of categories, prices as "12,50" and "gratuit", a missing capacity, a duplicate row, attendance above capacity, an invalid date. The pipeline absorbs all of it and **flags every anomaly instead of silently fixing it**.
 
